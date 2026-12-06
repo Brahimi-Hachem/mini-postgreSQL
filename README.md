@@ -37,10 +37,8 @@ The repository contains the following files:
 - `schema.sql` — Creates the database schema and relationships.
 - `seed.sql` — Inserts fictional sample data.
 - `queries.sql` — Contains SQL challenges and analytical queries.
-- `constraints_tests.sql` — Contains deliberately invalid statements used to test database constraints.
 - `indexes.sql` — Contains indexes used to explore query performance.
 - `README.md` — Project documentation.
-- `.gitignore` — Files and directories excluded from version control.
 
 ## Database Design
 
@@ -352,26 +350,9 @@ The inventory report includes:
 
 Products that have never been ordered are also included.
 
-## What I Practiced
+## Concepts covered
 
-This project helped reinforce the following database concepts:
-
-- Designing normalized relational schemas
-- Identifying entities and relationships
-- Primary and foreign keys
-- Referential integrity
-- Check and unique constraints
-- One-to-many relationships
-- Many-to-many relationships through a junction table
-- Multi-table joins
-- Aggregations
-- `GROUP BY` and `HAVING`
-- Handling missing data with `LEFT JOIN` and `COALESCE`
-- Subqueries
-- Date-based reporting
-- Indexing
-- Query execution plans
-- SQL-based analytical reporting
+The schema uses primary and foreign keys, check and unique constraints, and a junction table for the many-to-many relationship between orders and products. The queries use joins, `GROUP BY` and `HAVING`, subqueries, `LEFT JOIN` with `COALESCE`, and date-based reports. `indexes.sql` adds indexes and compares query plans.
 
 ## Tech Stack
 
